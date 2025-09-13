@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>big-money.work — Вакансия Представитель | Еженедельные выплаты</title>
+  <meta name="description" content="Вакансия Представитель: еженедельные выплаты, неограниченный доход, свободный график и компенсации. Подайте заявку за 1 клик." />
+  <link rel="canonical" href="https://big-money.work" />
+  <meta property="og:title" content="big-money.work — Вакансия Представитель" />
+  <meta property="og:description" content="Еженедельные выплаты, свободный график, компенсация топлива и связи, смартфон на старте. Подайте заявку за 1 клик." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://big-money.work" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --bg-soft: #ffffff;
+      --text: #0b0d11;
+      --muted: #667085;
+      --accent: #ffd84a;
+      --accent-2: #ffc700;
+      --glow: rgba(255, 216, 74, 0.5);
+      --radius: 18px;
+      --maxw: 1100px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: radial-gradient(1200px 800px at 80% -10%, rgba(255, 216, 74, 0.08), transparent 60%),
+                  radial-gradient(900px 600px at 10% -20%, rgba(255, 216, 74, 0.06), transparent 65%),
+                  var(--bg);
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(100% - 32px, var(--maxw)); margin-inline: auto; }
+
+    /* ====== NAVBAR ====== */
+    .nav {
+      position: sticky; top: 0; z-index: 50; backdrop-filter: blur(6px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.6));
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 0.5px;
+    }
+    .brand-badge { font-size: 12px; padding: 6px 10px; border-radius: 999px; color: #0b0d11; background: var(--accent);
+      box-shadow: 0 0 0 2px rgba(255,216,74,.15), 0 0 30px var(--glow) inset;
+    }
+    .slug { font-size: 12px; color: var(--muted); opacity: 0.9; }
+
+    /* ====== HERO ====== */
+    .hero { position: relative; padding: 90px 0 72px; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: center; }
+    @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; padding-top: 30px; } }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--glow); }
+    h1.title { font-size: clamp(28px, 5vw, 52px); line-height: 1.08; margin: 0 0 12px; }
+    .subtitle { font-size: clamp(16px, 2.4vw, 19px); color: #4b5565;  margin-bottom: 28px; }
+
+    /* Neon CTA button */
+    .cta-wrap { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    .button {
+      --pad-x: 20px; --pad-y: 14px;
+      position: relative; display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .3px;
+      padding: var(--pad-y) var(--pad-x); border-radius: 14px; color: #0b0d11;
+      background: linear-gradient(180deg, var(--accent), var(--accent-2));
+      box-shadow: 0 8px 24px rgba(255, 216, 74, 0.35), 0 0 0 2px rgba(255, 216, 74, 0.2) inset;
+      transform: translateZ(0);
+    }
+    .button:before {
+      content: ""; position: absolute; inset: -2px; border-radius: 16px;
+      background: conic-gradient(from 0deg, rgba(255,216,74,.0), rgba(255,216,74,.45), rgba(255,216,74,.0) 55%);
+      filter: blur(10px); opacity: .8; z-index: -1; animation: spin 4s linear infinite;
+    }
+    .button:hover { filter: brightness(1.04); box-shadow: 0 10px 26px rgba(255,216,74,.45), 0 0 0 2px rgba(255,216,74,.3) inset; }
+    .ghost { border: 1px dashed rgba(255,216,74,.35); color: var(--text); background: transparent; box-shadow: none; }
+    .ghost:hover { background: rgba(255,216,74,.06); }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Morphing blob visual */
+    .blob {
+      width: 100%; aspect-ratio: 1 / 1; border-radius: 40% 60% 45% 55% / 55% 45% 60% 40%;
+      background: radial-gradient(60% 60% at 60% 40%, rgba(255,216,74,.35), rgba(255,216,74,.12) 45%, rgba(255,216,74,0) 60%),
+                  linear-gradient(180deg, rgba(255,216,74,.18), rgba(255,216,74,.05));
+      box-shadow: inset 0 0 60px rgba(255,216,74,.18), 0 0 80px rgba(255,216,74,.08);
+      filter: drop-shadow(0 10px 40px rgba(255,216,74,.18));
+      animation: morph 12s ease-in-out infinite;
+    }
+    @keyframes morph {
+      0%, 100% { border-radius: 40% 60% 45% 55% / 55% 45% 60% 40%; transform: rotate(0deg); }
+      50% { border-radius: 62% 38% 58% 42% / 40% 60% 40% 60%; transform: rotate(8deg) scale(1.03); }
+    }
+
+    /* ====== FEATURES ====== */
+    .section { padding: 64px 0; position: relative; }
+    .section .head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+    .section h2 { margin: 0; font-size: clamp(22px, 4vw, 34px); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+
+    .card {
+      position: relative; padding: 18px; border-radius: var(--radius);
+      background: #ffffff;
+      border: 1px solid rgba(0,0,0,0.06);
+      box-shadow: 0 0 0 2px rgba(255,216,74,.06) inset, 0 10px 24px rgba(0,0,0,.08);
+      transition: transform .25s ease, box-shadow .25s ease;
+      overflow: hidden;
+    }
+    .card:after { content: ""; position: absolute; inset: -40%; background: radial-gradient(120px 60px at var(--mx,20%) var(--my,30%), rgba(255,216,74,.18), transparent 60%); opacity: 0; transition: opacity .25s ease; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 0 0 2px rgba(255,216,74,.12) inset, 0 12px 28px rgba(0,0,0,.12); }
+    .icon { width: 34px; height: 34px; border-radius: 8px; display: grid; place-items: center; margin-bottom: 10px;
+      background: linear-gradient(180deg, rgba(255,216,74,.3), rgba(255,216,74,.06));
+      color: #0b0d11; box-shadow: 0 0 0 1px rgba(255,216,74,.25) inset, 0 8px 20px var(--glow);
+      font-weight: 800;
+    }
+    .card h3 { margin: 8px 0 6px; font-size: 18px; }
+    .card p { margin: 0; color: #344054; font-size: 15px; }
+
+    /* ====== STEPS ====== */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 900px) { .steps { grid-template-columns: 1fr; } }
+    .step { counter-increment: step; padding: 18px; border-radius: var(--radius); background: #ffffff; border: 1px dashed rgba(255,216,74,.35); }
+    .step::before { content: counter(step); display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; margin-bottom: 8px;
+      background: linear-gradient(180deg, var(--accent), var(--accent-2)); color: #0b0d11; font-weight: 800; box-shadow: 0 6px 16px rgba(255,216,74,.3);
+    }
+
+    /* ====== FAQ ====== */
+    details { background: #ffffff; border: 1px solid rgba(0,0,0,0.08); border-radius: 14px; padding: 14px 16px; }
+    details + details { margin-top: 10px; }
+    summary { cursor: pointer; font-weight: 600; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    details[open] { box-shadow: 0 10px 28px rgba(0,0,0,.10), 0 0 0 1px rgba(255,216,74,.14) inset; }
+
+    /* ====== FOOTER ====== */
+    footer { padding: 40px 0 60px; color: var(--muted); font-size: 14px; border-top: 1px solid rgba(0,0,0,0.06); background: #fafafa; }
+
+    /* ====== REVEAL on scroll ====== */
+    [data-reveal] { opacity: 0; transform: translateY(12px) scale(.98); filter: blur(3px); transition: .6s cubic-bezier(.2,.65,.3,1); }
+    [data-reveal].in { opacity: 1; transform: none; filter: none; }
+
+    /* ====== Floating particles ====== */
+    .particles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .particle { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: rgba(255,216,74,.25); box-shadow: 0 0 14px var(--glow); animation: float var(--dur) linear infinite; }
+    @keyframes float {
+      from { transform: translateY(120%); opacity: 0; }
+      10% { opacity: .9; }
+      to { transform: translateY(-20%); opacity: 0; }
+    }
+
+    /* Accent underline */
+    .accent-underline { position: relative; display: inline-block; }
+    .accent-underline:after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 8px;
+      background: radial-gradient(60% 100% at 50% 90%, rgba(255,216,74,.55), rgba(255,216,74,0)); filter: blur(6px);
+      animation: shimmer 3.6s ease-in-out infinite;
+    }
+    @keyframes shimmer { 50% { opacity: .4; } }
+
+    /* Utility */
+    .muted { color: var(--muted); }
+    .chip { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; padding: 6px 10px; border-radius: 999px; border: 1px solid rgba(255,216,74,.25); background: rgba(255,216,74,.08); }
+
+    /* Mobile fine-tunes */
+    @media (max-width: 520px) {
+      .cta-wrap { flex-direction: column; align-items: stretch; }
+      .button { justify-content: center; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand" aria-label="big-money.work">
+        <span class="brand-badge">big-money.work</span>
+        <span class="slug">big-money.work</span>
+      </div>
+      <div class="cta">
+        <a class="button" href="https://trk.ppdu.ru/click/iQVKz925?erid=2SDnjcbs16H" target="_blank" rel="noopener nofollow noreferrer" aria-label="Подать заявку">Подать заявку</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="particles" aria-hidden="true" id="particles"></div>
+    <div class="container hero-grid">
+      <div data-reveal>
+        <div class="eyebrow"><span class="dot"></span> Вакансия • Представитель</div>
+        <h1 class="title">Работа с <span class="accent-underline">еженедельными выплатами</span> и свободным графиком</h1>
+        <p class="subtitle">Присоединяйтесь к команде, которая ценит ваш вклад: смартфон и сумка/рюкзак на старте, компенсация топлива и связи, возможность роста и внутренние вакансии.</p>
+        <div class="cta-wrap">
+          <a class="button" href="https://trk.ppdu.ru/click/iQVKz925?erid=2SDnjcbs16H" target="_blank" rel="noopener nofollow noreferrer">Подать заявку</a>
+          <a class="button ghost" href="#benefits">Смотреть преимущества</a>
+        </div>
+        <div style="margin-top:14px" class="muted">
+          <span class="chip" title="Адрес страницы">🔗 big-money.work</span>
+        </div>
+      </div>
+      <div data-reveal>
+        <div class="blob" role="img" aria-label="Декоративная светящаяся форма"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="head" data-reveal>
+          <h2>Почему это <span class="accent-underline">выгодно</span></h2>
+          <a class="button" href="https://trk.ppdu.ru/click/iQVKz925?erid=2SDnjcbs16H" target="_blank" rel="noopener nofollow noreferrer">Подать заявку</a>
+        </div>
+        <p class="lead" data-reveal><strong>Еженедельные выплаты</strong> без задержек, <strong>доход без потолка</strong> (к 2‑му месяцу некоторые представители получали около <strong>150 000 ₽</strong>), <strong>свободный график</strong> от 2 часов в день, компенсация <strong>топлива/проезда</strong> и <strong>связи</strong>, <strong>смартфон и рюкзак</strong> на старте, <strong>рост по внутренним вакансиям</strong>, стабильность — с 2006 года и <strong>50+ млн клиентов</strong>.</p>
+        <div class="grid">
+          <article class="card" data-reveal>
+            <div class="icon">₽</div>
+            <h3>Еженедельные выплаты</h3>
+            <p>Прозрачная схема начислений — получайте доход каждую неделю без задержек.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon">∞</div>
+            <h3>Неограниченный доход</h3>
+            <p>За второй месяц некоторые представители получали около <b>150 000 ₽</b> — всё зависит от ваших результатов.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon">⏱</div>
+            <h3>Свободный график</h3>
+            <p>От 2 часов в день и от 4 смен в месяц — подстраивайте работу под свою жизнь.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon">❤️</div>
+            <h3>Страхование здоровья</h3>
+            <p>Заботимся о вашей безопасности и здоровье во время работы.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon">⛽</div>
+            <h3>Компенсации</h3>
+            <p>Возмещаем затраты на топливо и проезд, оплачиваем мобильную связь.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon">📦</div>
+            <h3>Стартовый комплект</h3>
+            <p>Смартфон и сумка/рюкзак на старте, чтобы вы сразу могли приступить к работе.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon">📈</div>
+            <h3>Рост и внутренняя карьера</h3>
+            <p>Внутренние вакансии — переходите на роли с большей ответственностью и доходом.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon">🧩</div>
+            <h3>Можно как подработка</h3>
+            <p>Идеально, если хотите дополнительный доход без отказа от текущих дел.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon">🏛</div>
+            <h3>Стабильность</h3>
+            <p>Обслуживаем более <b>50 млн</b> клиентов, работаем с <b>2006</b> года.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="steps">
+      <div class="container">
+        <div class="head" data-reveal>
+          <h2>Как начать</h2>
+        </div>
+        <div class="steps">
+          <div class="step" data-reveal>
+            <h3>Заполните короткую анкету</h3>
+            <p class="muted">Нажмите «Подать заявку» и оставьте контакты — это займёт 1–2 минуты.</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Быстрый созвон</h3>
+            <p class="muted">Обсудим детали, подтвердим график и оформим документы онлайн.</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Выход на смену</h3>
+            <p class="muted">Получите стартовый комплект и первые задания. Доход — уже на первой неделе.</p>
+          </div>
+        </div>
+        <div style="margin-top: 22px" data-reveal>
+          <a class="button" href="https://trk.ppdu.ru/click/iQVKz925?erid=2SDnjcbs16H" target="_blank" rel="noopener nofollow noreferrer">Подать заявку</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="head" data-reveal>
+          <h2>Вопросы и ответы</h2>
+        </div>
+        <details data-reveal>
+          <summary>Это официальное оформление?</summary>
+          <p class="muted">Да, оформление согласно требованиям и политике работодателя. Подробности подтверждаем в ходе собеседования.</p>
+        </details>
+        <details data-reveal>
+          <summary>Есть ли обучение?</summary>
+          <p class="muted">Предусмотрены вводные материалы и поддержка куратора на старте.</p>
+        </details>
+        <details data-reveal>
+          <summary>Как рассчитывается доход?</summary>
+          <p class="muted">Доход зависит от количества выполненных задач и показателей. Выплаты — еженедельно.</p>
+        </details>
+        <details data-reveal>
+          <summary>Можно совмещать с основной работой?</summary>
+          <p class="muted">Да, график гибкий: от 2 часов в день и от 4 смен в месяц.</p>
+        </details>
+        <p class="muted" style="margin-top:14px" data-reveal>
+          *Информация на сайте носит ознакомительный характер. Условия могут меняться в зависимости от региона и показателей. Точные условия — по ссылке «Подать заявку».
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center">
+        <div>© <span id="year"></span> big-money.work. Все права защищены.</div>
+        <div class="slug">Страница: big-money.work</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+
+    // Particles (floating yellow dots)
+    const container = document.getElementById('particles');
+    const count = 36;
+    for (let i = 0; i < count; i++) {
+      const s = document.createElement('span');
+      s.className = 'particle';
+      const size = 3 + Math.random() * 6;
+      s.style.width = s.style.height = size + 'px';
+      s.style.left = Math.random() * 100 + '%';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.opacity = 0;
+      s.style.animationDelay = (Math.random() * 6).toFixed(2) + 's';
+      s.style.setProperty('--dur', (12 + Math.random() * 16).toFixed(2) + 's');
+      container.appendChild(s);
+    }
+
+    // Magnetic hover for cards
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        card.style.setProperty('--mx', x + '%');
+        card.style.setProperty('--my', y + '%');
+      });
+    });
+
+    // Smooth anchor fix
+    document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href').slice(1);
+      const el = document.getElementById(id);
+      if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }));
+  </script>
+</body>
+</html>
