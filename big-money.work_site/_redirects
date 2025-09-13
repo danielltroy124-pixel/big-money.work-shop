@@ -1,0 +1,5 @@
+# Force www -> apex
+https://www.big-money.work/*  https://big-money.work/:splat  301!
+http://www.big-money.work/*   https://big-money.work/:splat  301!
+# SPA style fallback (optional, safe for static too)
+/*  /index.html  200
